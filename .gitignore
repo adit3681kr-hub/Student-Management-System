@@ -1,0 +1,13 @@
+*.class
+*.jar
+*.zip
+.DS_Store
+bin/
+out/
+.idea/
+*.iml
+target/
+.classpath
+.project
+.settings/
+test_input.txt
